@@ -1,0 +1,5 @@
+week,from,to,total_usd,long_usd,short_usd,long_share_pct,liquidations,markets,min_usd,coverage_pct,biggest_coin,biggest_usd,biggest_side,biggest_time_utc,report_url
+2026-week-49,2026-11-30,2026-12-06,1510233969,1053422992,456810977,69.8,25360,75,5000,91.9,ETH,13881328,long,2026-12-03 05:50 UTC,https://coretrading.ai/liquidation-report/2026-week-49
+2026-week-50,2026-12-07,2026-12-13,603228209,302994962,300233247,50.2,12385,75,5000,99.8,BTC,11435681,long,2026-12-09 19:06 UTC,https://coretrading.ai/liquidation-report/2026-week-50
+2026-week-51,2026-12-14,2026-12-20,642122402,343030102,299092300,53.4,12997,75,5000,99.9,ETH,11899986,short,2026-12-18 16:28 UTC,https://coretrading.ai/liquidation-report/2026-week-51
+2026-week-52,2026-12-21,2026-12-27,566661774,246504530,320157244,43.5,10679,75,5000,99.9,BTC,10072453,long,2026-12-23 02:05 UTC,https://coretrading.ai/liquidation-report/2026-week-52
